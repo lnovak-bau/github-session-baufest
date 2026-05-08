@@ -1,0 +1,17 @@
+[tool.poetry]
+name = "backend-jwt-fastapi"
+version = "0.1.0"
+description = "FastAPI Web API con autenticacion JWT y refresh token"
+authors = ["Luis Novak <lnovak@example.com>"]
+readme = "README.md"
+package-mode = false
+
+[tool.poetry.dependencies]
+python = "^3.11"
+fastapi = "^0.115.0"
+uvicorn = { extras = ["standard"], version = "^0.32.0" }
+PyJWT = "^2.9.0"
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"
